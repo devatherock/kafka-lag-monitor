@@ -16,6 +16,7 @@
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - chore(deps): update gradle to v9.9.3
 - fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.8
+- fix(deps): update dependency com.fasterxml.jackson.core:jackson-databind to v2.23.0
 
 ## [2.1.0] - 2026-09-07
 ### Changed
