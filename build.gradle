@@ -23,16 +23,6 @@ micronaut {
     }
 }
 
-configurations {
-    // Force dependency versions to use dependencies without vulnerabilities
-    all {
-        resolutionStrategy {
-            force 'org.jsoup:jsoup:1.21.1'
-            force 'com.fasterxml.jackson.core:jackson-databind:2.23.0'
-        }
-    }
-}
-
 dependencies {
     def lombokVersion = '1.18.48'
 
