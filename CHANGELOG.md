@@ -12,6 +12,7 @@
 - chore(deps): update gradle to v9.9.3
 - fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.8
 - chore(deps): update gradle to v9.9.4
+- chore(deps): update alpine docker tag to v3.25.0
 
 ### Removed
 - Jackson version override
