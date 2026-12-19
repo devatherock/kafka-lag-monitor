@@ -15,6 +15,7 @@
 - chore(deps): update alpine docker tag to v3.25.0
 - fix(deps): update dependency net.bytebuddy:byte-buddy to v1.18.17-jdk5
 - chore(deps): update alpine docker tag to v3.25.1
+- fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.10
 
 ### Removed
 - Jackson version override
