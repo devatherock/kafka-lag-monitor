@@ -14,6 +14,7 @@
 - chore(deps): update gradle to v9.9.4
 - chore(deps): update alpine docker tag to v3.25.0
 - fix(deps): update dependency net.bytebuddy:byte-buddy to v1.18.17-jdk5
+- chore(deps): update alpine docker tag to v3.25.1
 
 ### Removed
 - Jackson version override
