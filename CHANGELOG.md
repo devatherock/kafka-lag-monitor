@@ -15,6 +15,7 @@
 - fix(deps): update dependency org.apache.kafka:kafka-clients to v4.4.0
 - fix(deps): update dependency org.objenesis:objenesis to v3.6
 - fix(deps): update dependency org.spockframework:spock-core to v2.5-groovy-6.0
+- chore(deps): update cimg/openjdk docker tag to v25
 
 ### Removed
 - Jackson version override
