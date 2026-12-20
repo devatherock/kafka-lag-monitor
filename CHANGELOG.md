@@ -3,16 +3,12 @@
 ## [Unreleased]
 ### Changed
 - chore(deps): update plugin com.gradleup.shadow to v9.6.1
-- chore(deps): update alpine docker tag to v3.24.4
 - chore(deps): update cimg/openjdk docker tag to v21.0.13
 - chore(deps): update influxdb docker tag to v1.13.2
 - fix(deps): update dependency org.xerial.snappy:snappy-java to v1.1.10.12
 - chore(deps): update plugin io.micronaut.application to v4.6.2
 - chore(deps): update plugin org.sonarqube to v6.3.1.5724
-- chore(deps): update gradle to v9.9.3
-- fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.8
 - chore(deps): update gradle to v9.9.4
-- chore(deps): update alpine docker tag to v3.25.0
 - fix(deps): update dependency net.bytebuddy:byte-buddy to v1.18.17-jdk5
 - chore(deps): update alpine docker tag to v3.25.1
 - fix(deps): update dependency ch.qos.logback:logback-classic to v1.6.10
