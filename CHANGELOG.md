@@ -3,11 +3,9 @@
 ## [Unreleased]
 ### Changed
 - chore(deps): update plugin com.gradleup.shadow to v9.6.1
-- chore(deps): update cimg/openjdk docker tag to v21.0.13
 - chore(deps): update influxdb docker tag to v1.13.2
 - fix(deps): update dependency org.xerial.snappy:snappy-java to v1.1.10.12
 - chore(deps): update plugin io.micronaut.application to v4.6.2
-- chore(deps): update plugin org.sonarqube to v6.3.1.5724
 - chore(deps): update gradle to v9.9.4
 - fix(deps): update dependency net.bytebuddy:byte-buddy to v1.18.17-jdk5
 - chore(deps): update alpine docker tag to v3.25.1
@@ -18,6 +16,7 @@
 - chore(deps): update cimg/openjdk docker tag to v25
 - chore(deps): update plugin com.diffplug.spotless to v8
 - chore(deps): update plugin org.sonarqube to v7
+- Upgraded micronaut platform to `4.10.26`
 
 ### Removed
 - Jackson version override
