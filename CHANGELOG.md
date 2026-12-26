@@ -17,6 +17,7 @@
 - chore(deps): update plugin com.diffplug.spotless to v8
 - chore(deps): update plugin org.sonarqube to v7
 - Upgraded micronaut platform to `4.10.26`
+- fix(deps): update dependency net.logstash.logback:logstash-logback-encoder to v9
 
 ### Removed
 - Jackson version override
